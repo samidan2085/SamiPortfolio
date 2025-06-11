@@ -1,4 +1,4 @@
-/* Base Styles - Mobile First */
+/* Base Styles */
 .navbar {
     height: 5rem;
     width: 100vw;
@@ -21,7 +21,7 @@
     z-index: 1001;
 }
 
-/* Desktop Menu - Hidden on Mobile */
+/* Desktop Menu */
 .desktopMenu {
     display: none;
 }
@@ -107,19 +107,19 @@
 /* Mobile Menu */
 .mobileMenu {
     position: fixed;
-    top: 0;
+    top: 5rem;
     right: -100%;
     width: 100%;
-    height: calc(100vh - 5rem); /* Account for navbar height */
-    margin-top: 5rem; /* Push down by navbar height */
+    max-height: 70vh;
     background: rgba(30, 30, 30, 0.98);
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
+    padding: 1rem 0;
     transition: right 0.3s ease;
     z-index: 999;
     overflow-y: auto;
+    backdrop-filter: blur(5px);
 }
 
 .mobileMenu.active {
@@ -127,11 +127,10 @@
 }
 
 .mobileMenuListItem {
-    margin: 1.5rem 0;
+    margin: 1rem 0;
     cursor: pointer;
     color: white;
-    font-size: 1.5rem;
-    position: relative;
+    font-size: 1.2rem;
     padding: 0.5rem 1rem;
     border-radius: 0.5rem;
     transition: all 0.3s ease;
@@ -156,7 +155,7 @@
     padding: 0.75rem 1.5rem;
     border-radius: 2rem;
     font-size: 1rem;
-    margin: 2rem 0;
+    margin: 1rem 0;
     display: flex;
     align-items: center;
     cursor: pointer;
@@ -175,20 +174,18 @@
     margin-right: 0.5rem;
 }
 
-/* Tablet View (min-width: 600px) */
+/* Responsive Styles */
 @media screen and (min-width: 600px) {
     .mobileMenu {
         width: 60%;
-        height: calc(100vh - 5rem);
+        right: -60%;
     }
     
-    .mobileMenuListItem {
-        font-size: 1.8rem;
-        margin: 1.8rem 0;
+    .mobileMenu.active {
+        right: 0;
     }
 }
 
-/* Laptop View (min-width: 992px) */
 @media screen and (min-width: 992px) {
     .mobileMenuBtn {
         display: none;
@@ -212,7 +209,6 @@
     }
 }
 
-/* Desktop View (min-width: 1200px) */
 @media screen and (min-width: 1200px) {
     .desktopMenuListItem {
         font-size: 1.1rem;

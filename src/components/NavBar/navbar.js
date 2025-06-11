@@ -1,10 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './navbar.css';
 import logo from '../../assets/sdl.png';
 import ContactImg from '../../assets/contact.png';
 import { Link } from 'react-scroll';
 import { FaBars, FaTimes } from 'react-icons/fa';
-import { useState } from 'react';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -50,17 +49,17 @@ function Navbar() {
           >
             About Me
           </Link>
-         <Link 
-  to='works'  // Changed from 'project'
-  spy={true} 
-  smooth={true} 
-  offset={-70} 
-  duration={500} 
-  className='desktopMenuListItem'
-  onClick={closeMenu}
->
-  Projects
-</Link>
+          <Link 
+            to='works'
+            spy={true} 
+            smooth={true} 
+            offset={-70} 
+            duration={500} 
+            className='desktopMenuListItem'
+            onClick={closeMenu}
+          >
+            Projects
+          </Link>
         </div>
         
         <Link 
@@ -75,15 +74,14 @@ function Navbar() {
           Contact Me
         </Link>
 
-        {/* Mobile Menu Button */}
         <button 
           className='mobileMenuBtn'
           onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
         >
           {menuOpen ? <FaTimes /> : <FaBars />}
         </button>
 
-        {/* Mobile Menu */}
         <div className={`mobileMenu ${menuOpen ? 'active' : ''}`}>
           <Link 
             to='intro' 
@@ -119,17 +117,16 @@ function Navbar() {
             About Me
           </Link>
           <Link 
-  to="works"  // Changed from 'project'
-  spy={true} 
-  smooth={true} 
-  offset={-70} 
-  duration={500} 
-  className='mobileMenuListItem'
-  onClick={closeMenu}
->
-  Projects
-</Link>
-          
+            to="works"
+            spy={true} 
+            smooth={true} 
+            offset={-70} 
+            duration={500} 
+            className='mobileMenuListItem'
+            onClick={closeMenu}
+          >
+            Projects
+          </Link>
           <Link 
             to='contact' 
             spy={true} 
