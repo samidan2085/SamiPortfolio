@@ -1,0 +1,90 @@
+/* works.css */
+.works-section {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0rem;
+}
+
+.works-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+/* Add to project.css */
+#works {
+    scroll-margin-top: 80px;
+    /* Match navbar height */
+    padding-top: 2rem;
+}
+#project {
+  scroll-margin-top: 80px;
+  padding-top: 2rem;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    background: #1e1e1e;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.project-images {
+    display: grid;
+    gap: 1rem;
+}
+
+.project-images img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tech-stack {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.tech-stack span {
+    background: black;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.skill-bars {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.progress-bar {
+    height: 8px;
+    background: white;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #2ecc71;
+    transition: width 0.5s ease;
+}
+
+.stats {
+    color: #2ecc71;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,200 @@
+#intro {
+    height: 100vh;
+    width: 100vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    background: #1e1e1e;
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+}
+
+.introContainer {
+    width: 100%;
+    height: 100%;
+}
+
+.introContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.introText {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 60%;
+    z-index: 2;
+}
+
+.nameHeader {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.hello {
+    font-size: 1.75rem;
+    font-weight: 300;
+    color: white;
+}
+
+.introName {
+    font-size: 2rem;
+    font-weight: 600;
+    color: yellow;
+}
+
+.introTitle {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.introPara {
+    font-size: 1.1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 35rem;
+    color: #ccc;
+}
+
+.introBtn {
+    background: white;
+    color: black;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: fit-content;
+}
+
+.introBtn:hover {
+    background: yellow;
+    transform: scale(1.05);
+}
+
+.introImgContainer {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.imageFrame {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 5px solid yellow;
+    padding: 5px;
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
+    position: absolute;
+    right: 0;
+}
+
+.introImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Tablet View */
+@media screen and (max-width: 768px) {
+    .introContent {
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .introText {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+        padding-top: 2rem;
+    }
+    
+    .nameHeader {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .introImgContainer {
+        width: 100%;
+        position: relative;
+        margin-top: 2rem;
+    }
+    
+    .imageFrame {
+        position: relative;
+        right: auto;
+        width: 250px;
+        height: 250px;
+    }
+    
+    .introPara {
+        max-width: 100%;
+    }
+    
+    .introBtn {
+        margin: 0 auto;
+    }
+}
+
+/* Mobile View - Image Behind Text */
+@media screen and (max-width: 480px) {
+    #intro {
+        height: auto;
+        min-height: 100vh;
+        padding: 4rem 1rem;
+    }
+    
+    .introContent {
+        flex-direction: column-reverse;
+    }
+    
+    .introText {
+        background: rgba(30, 30, 30, 0.8);
+        padding: 1.5rem;
+        border-radius: 1rem;
+        backdrop-filter: blur(5px);
+        margin-top: -3rem;
+        z-index: 3;
+    }
+    
+    .introImgContainer {
+        z-index: 1;
+        margin-top: 0;
+    }
+    
+    .imageFrame {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .hello {
+        font-size: 1.5rem;
+    }
+    
+    .introName {
+        font-size: 1.75rem;
+    }
+    
+    .introTitle {
+        font-size: 2rem;
+    }
+}
