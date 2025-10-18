@@ -3,7 +3,7 @@ import React from 'react';
 import './about.css';
 import { FaDownload, FaGraduationCap, FaCode } from 'react-icons/fa';
 import profileImg from '../../assets/sdl.png';
- import cvPdf from '../../assets/Samuel Demilew cv.pdf'; // Uncomment if using direct import
+ import cvPdf from '../../assets/Samuel Demilew Cv .pdf'; // Uncomment if using direct import
 
 const About = () => {
   const handleDownloadCV = () => {
